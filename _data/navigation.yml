@@ -1,0 +1,37 @@
+# main links links
+main:
+  - title: "About Me"
+    url: "/#about-me"
+
+  # - title: "Research Interests"
+  #   url: "/#-research-interests"
+
+  - title: "News"
+    url: "/#-news"
+
+  - title: "Research"
+    url: "/#-research"
+
+  # - title: "Honors and Awards"
+  #   url: "/#-honors-and-awards"
+
+  # - title: "Educations"
+  #   url: "/#-educations"
+
+  # - title: "Invited Talks"
+  #   url: "/#-invited-talks"
+
+  # - title: "Internships"
+  #   url: "/#-internships"
+
+  - title: "Services"
+    url: "/#-services"
+
+  # - title: "Join Us"
+  #   url: "/#-join-us"
+
+  - title: "Misc"
+    url: "/#-misc"
+
+  # - title: "Projects"
+  #   url: /publications/
