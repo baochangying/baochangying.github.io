@@ -27,7 +27,7 @@ author:
   location         : "Yan'an, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=mhpkWSYAAAAJ"
+  googlescholar    : # "https://scholar.google.com/citations?user=mhpkWSYAAAAJ"
   email            : "baochangyingi@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
